@@ -1,4 +1,4 @@
-# 📘 SQL Week 2 Assignment – Basic Queries & Filtering
+# SQL Week 2 Assignment – Basic Queries & Filtering
 
 This repository contains solutions to the Week 2 SQL assignment for PLP Academy.
 
